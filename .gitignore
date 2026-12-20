@@ -1,0 +1,37 @@
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Local databases & runtime data
+backend/data/
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Environment
+.env
+.env.local
+
+# Node / Expo / Tauri 2 build outputs
+node_modules/
+apps/*/node_modules/
+apps/web/dist/
+apps/mobile/dist/
+apps/mobile/android/
+apps/mobile/ios/
+.expo/
+apps/desktop/dist/
+apps/desktop/src-tauri/target/
+apps/desktop/src-tauri/gen/
+
+# OS / Editor
+.DS_Store
+*.log
+diagnose-report.txt

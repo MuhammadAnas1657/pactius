@@ -1,0 +1,23 @@
+{
+  "name": "@pacteus/desktop",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Pacteus desktop client (Tauri v2): shared React Native UI + floating companion + local collector agent",
+  "scripts": {
+    "tauri": "tauri",
+    "prepare-frontend": "node scripts/prepare-frontend.mjs",
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "info": "tauri info",
+    "test:rust": "cargo test --manifest-path src-tauri/Cargo.toml --workspace"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.2.0",
+    "@tauri-apps/plugin-global-shortcut": "^2.2.0",
+    "@tauri-apps/plugin-notification": "^2.2.0",
+    "@tauri-apps/plugin-shell": "^2.2.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.2.0"
+  }
+}
